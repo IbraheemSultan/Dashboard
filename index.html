@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+
+    <!-- css lINKES -->
+    <link rel="stylesheet" href="master.css">
+
+    <!-- Fontawesome CDN  -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+
+    <section class="dashboard">
+        <aside class="sidebar collapsed">
+            <div>
+                <h1 class="Logo"><span class="text">Dashboard</span></h1>
+                <nav>
+                    <ul>
+                        <li><a href="#" class="nav-links"><i class="fa-solid fa-chart-line"></i><span class="text">Overview</span></a></li>
+                        <li><a href="#" class="nav-links"><i class="fa-solid fa-chart-gantt"></i><span class="text">Analytics</span></a></li>
+                        <li><a href="#" class="nav-links"><i class="fa-solid fa-folder"></i><span class="text">Projects</span></a></li>
+                        <li><a href="#" class="nav-links active"><i class="fa-solid fa-users "></i><span class="text">Team</span></a></li>
+                        <li><a href="#" class="nav-links"><i class="fa-solid fa-gear"></i><span class="text">Settings</span></a></li>
+                        <li><a href="#" class="nav-links"><i class="fa-solid fa-circle-question"></i><span class="text">Support</span></a></li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="collapse-btn">
+                <button onclick=""><i class="fa-solid fa-chevron-left"></i> <span class="text">Collapse</span> </button>
+            </div>
+        </aside>
+        <!-- Main Content -->
+        <div class="main-content">
+            <div class="container">
+                <h2>Welcome to Dashboard </h2>
+                <div class="dashboard-content">
+                    <div class="content-header">
+                        <i class="fa-solid fa-chart-line"></i>
+                        <h3>Your Dashboard Content</h3>
+                        <p>This is where your main dashboard content would be displayed. The sidebar on the left can be
+                            collapsed to save space.</p>
+                    </div>
+                    <div class="cards">
+                        <div class="card">
+                            <div class="blue"><i class="fa-solid fa-chart-gantt"></i></div>
+                            <h4>Analytics</h4>
+                            <p>View detailed analytics insights</p>
+                        </div>
+                        <div class="card">
+                            <div class="green"><i class="fa-solid fa-folder"></i></div>
+                            <h4>Projects </h4>
+                            <p>Manage all your projects in one place </p>
+                        </div>
+                        <div class="card">
+                            <div class="purple"><i class="fa-solid fa-users"></i></div>
+                            <h4>Team </h4>
+                            <p>Collaborate with your team members</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
